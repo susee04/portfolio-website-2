@@ -1,0 +1,270 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+#navitem1 {
+    font-weight: 300;
+    color: white;
+    font-family: "Roboto"
+}
+
+#navitem2 {
+    font-weight: 300;
+    color: white;
+    font-family: "Roboto"
+}
+
+#navitem3 {
+    font-weight: 300;
+    color: white;
+    font-family: "Roboto"
+}
+
+#navitem4 {
+    font-weight: 300;
+    color: white;
+    font-family: "Roboto"
+}
+
+.portfolio-section {
+    background-color: #191a1d;
+}
+
+.portfolio-image {
+    width: 350px;
+}
+
+.name {
+    color: #4b6cc1;
+}
+
+.portfolio-heading {
+    color: white;
+    font-size: 50px;
+}
+
+.portfolio-description {
+    color: #9aa5b1;
+    font-size: 30px;
+}
+
+.button {
+    color: white;
+    border-radius: 6px;
+    background-color: #4b6cc1;
+    border-width: 0px;
+    padding: 5px;
+    font-size: 25px
+}
+
+
+.about-me-section-bg-container {
+    background-color: #323f4b;
+    color: white;
+    font-size: 14px;
+    padding: 40px 0;
+}
+
+.about-me-section-bg-container {
+
+    background-color: #121212;
+}
+
+
+.about-heading {
+    color: yellow;
+    font-size: 28px;
+}
+
+.aboutme {
+    font-weight: bold;
+}
+
+.about-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.para {
+    color: #9aa5b1;
+    font-size: 18px;
+}
+
+/* Skills Section */
+.skills-bg-container {
+    background-color: #1f2933;
+    padding: 40px 0;
+}
+
+.skills-heading {
+    color: yellow;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.skill-icon-bg-container {
+    background-color: #323f4b;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    height: 100%;
+}
+
+.skill-image {
+    width: 80px;
+    margin: 10px auto;
+}
+
+.skills-para {
+    color: white;
+    margin-top: 10px;
+}
+
+
+.portfolio-bg-container {
+    background-color: #3e4c59;
+}
+
+.portfolio-heading {
+    color: yellow;
+    font-size: 24px;
+    margin: 13px;
+}
+
+.portfolio-para {
+    font-size: 33px;
+    color: white;
+    font-weight: bold;
+}
+
+.image {
+    width: 90vw;
+}
+
+.card-container {
+    background-color: #323f4b;
+
+}
+
+.link {
+    color: yellow;
+}
+
+.para1 {
+    color: #9aa5b1;
+    font-size: 18px;
+    padding: 5px;
+    margin: 5px;
+}
+
+.para2 {
+    color: white;
+    font-size: 42px;
+    padding: 5px;
+    margin: 5px;
+}
+
+.para3 {
+    color: #9aa5b1;
+    font-size: 28px;
+    padding: 5px;
+    margin: 5px;
+}
+
+
+.services-bg-container {
+    background-color: #52606d;
+}
+
+.services-heading {
+    color: yellow;
+    font-size: 28px;
+    margin: 8px;
+    padding: 5px;
+}
+
+.services-para {
+    color: white;
+    font-size: 42px;
+    font-weight: bold
+}
+
+.card-container {
+    background-color: #323f4b;
+    border-radius: 6px;
+}
+
+.image {
+    width: 75px;
+    padding: 5px;
+    margin: 5px;
+}
+
+.icon-heading {
+    color: white;
+    font-size: 36px;
+    font-weight: bold;
+    padding: 5px;
+    margin: 5px;
+}
+
+.icon-para {
+    color: #9aa5b1;
+    font-size: 22px;
+    padding: 5px;
+    margin: 5px;
+}
+
+.bg-container {
+    background-image: url("https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/portfolio-work-done-bg.png");
+    height: 50vh;
+    background-size: cover;
+}
+
+.line {
+    background-color: white;
+}
+
+.work-para1 {
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.work-para2 {
+    color: white;
+}
+
+
+.footer-image {
+    width: 80px;
+    border-radius: 30px;
+    margin: 9px;
+    padding: 5px;
+}
+
+.footer-bg-container {
+    background-color: #001c32;
+}
+
+.footer-heading {
+    color: yellow;
+    font-weight: bold;
+    font-size: 30px;
+    margin: 9px;
+    padding: 5px
+}
+
+.footer-para {
+    color: #9aa5b1;
+    margin: 9px;
+    padding: 5px;
+    font-size: 20px;
+}
+
+.footer-line {
+    background-color: #9aa5b1;
+}
+
+.footer-bottom-bg-container {
+    background-color: #0d2436;
+}
